@@ -5,6 +5,7 @@ requests==2.31.0
 pandas==2.1.4
 numpy==1.26.4
 matplotlib==3.10.0
+pyparsing==3.2.1        # dependência do Matplotlib; versão fixada para evitar avisos de depreciação
 
 # Notebook de análise exploratória
 notebook==7.0.4
