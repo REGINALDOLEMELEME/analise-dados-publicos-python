@@ -1,0 +1,16 @@
+2026-12-22 13:24:59 | INFO    | main         | === FASE 1 — COLETA ===
+2026-12-22 13:24:59 | INFO    | main         | Modo offline: 16/16 arquivos íntegros
+2026-12-22 13:24:59 | INFO    | main         | === FASE 2 — PREPARAÇÃO E VALIDAÇÃO ===
+2026-12-22 13:24:59 | INFO    | src.preparar | Dados brutos carregados: 2968 linhas, 8 colunas
+2026-12-22 13:24:59 | INFO    | src.preparar | Limpeza: {'linhas_entrada': 2968, 'linhas_com_nulos_removidas': 0, 'linhas_duplicadas_removidas': 0, 'linhas_saida': 2968}
+2026-12-22 13:24:59 | INFO    | src.preparar | Validação: 8 de 9 verificações aprovadas
+2026-12-22 13:24:59 | INFO    | src.preparar | Base tratada salva: dados/tratado/violencia_mulher_sp.csv (2968 linhas)
+2026-12-22 13:24:59 | INFO    | main         | === FASES 3 e 4 — ANÁLISE E AVALIAÇÃO ===
+2026-12-22 13:24:59 | INFO    | src.analisar | Gráfico salvo: imagens/a1_quebras_de_serie.png
+2026-12-22 13:24:59 | INFO    | src.analisar | Gráfico salvo: imagens/a2_feminicidio_por_regiao.png
+2026-12-22 13:24:59 | INFO    | src.analisar | Gráfico salvo: imagens/a3_proporcao_feminicidio.png
+2026-12-22 13:25:00 | INFO    | src.analisar | Gráfico salvo: imagens/a4_sazonalidade.png
+2026-12-22 13:25:00 | INFO    | src.analisar | Gráfico salvo: imagens/a5_comparacao_regime_atual.png
+2026-12-22 13:25:00 | INFO    | src.analisar | Relatório de resultados salvo: relatorios/resultados.md
+2026-12-22 13:25:00 | INFO    | main         | === CONCLUÍDO em 1.4 s ===
+2026-12-22 13:25:00 | INFO    | main         | Veja: relatorios/resultados.md, relatorios/relatorio_validacao.md e imagens/
