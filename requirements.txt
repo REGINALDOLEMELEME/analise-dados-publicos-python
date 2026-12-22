@@ -1,0 +1,13 @@
+# Coleta
+requests==2.31.0
+
+# Análise e visualização
+pandas==2.1.4
+numpy==1.26.4
+matplotlib==3.10.0
+
+# Notebook de análise exploratória
+notebook==7.0.4
+
+# Testes automatizados
+pytest==8.1.1
